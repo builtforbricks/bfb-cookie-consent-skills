@@ -39,6 +39,12 @@ cookie database. Tell the owner which page you read.
 | `policy_url` | The vendor's privacy page, https |
 | `language` | Empty for every language; a locale (`ro_RO`) to show the entry in that language only |
 
+From plugin 1.4.0 the banner's service list also reads these entries: under a service it shows the provider, privacy
+policy and durations of the entries whose `service` is named as the service is (or as the library names it), unless the
+owner typed that detail on the Services tab. So name `service` exactly as the service is named on the Services tab.
+Transfers outside the EU/EEA are never taken from here: only the owner states them, under the service's Details for
+visitors. Agents can't set those details; point the owner to them.
+
 To translate an entry, add another with the same `name` and the `language` set; the original stays for the other
 languages. If the vendor publishes nothing you can read, say so and leave the entry out. Never invent a name, a
 duration or a purpose.
