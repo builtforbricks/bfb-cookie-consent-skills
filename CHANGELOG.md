@@ -4,6 +4,12 @@ Each release of this pack names the BFB Cookie Consent version it was checked ag
 `skills/bfbcc-update/references/index.json`). Skills and plugin are released together; a pack never describes a
 plugin that has not shipped.
 
+## 0.3.14, 2026-12-22
+
+Verified up to BFB Cookie Consent 1.4.1.
+
+- Checked against 1.4.1 (minified front-end files, Polish and Dutch): no skill needed a change.
+
 ## 0.3.13, 2026-12-01
 
 Verified up to BFB Cookie Consent 1.4.0.
